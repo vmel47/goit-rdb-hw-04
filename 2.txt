@@ -1,0 +1,22 @@
+use LibraryManagement;
+
+INSERT INTO authors (author_name)
+values("Sam");
+
+INSERT INTO authors (author_name)
+values("Vasil");
+
+INSERT INTO genres (genre_name)
+values("Crazy");
+
+INSERT INTO genres (genre_name)
+values("Old school");
+
+INSERT INTO books (title, publication_year, author_id, genre_id)
+values("Hello", "1995", 1, 1);
+
+INSERT INTO users (username, email)
+values("Some guy", "dont_email_me@never.net");
+
+INSERT INTO borrowed_books (book_id, user_id, borrow_date, return_date)
+values(1, 1, "2005-05-05", "2007-07-07");
